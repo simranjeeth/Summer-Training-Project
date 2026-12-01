@@ -1,0 +1,6 @@
+{
+  "name": "Network Service Banner Grabbing and Service Enumeration Tool",
+  "description": "An ethical full-stack cybersecurity audit tool for banner grabbing, TCP service enumeration, heuristic version fingerprinting, and standard compliance reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
